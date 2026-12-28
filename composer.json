@@ -22,6 +22,9 @@
     "autoload": {
         "psr-4": { "Netgen\\Bundle\\MetadataBundle\\": "bundle/" }
     },
+    "autoload-dev": {
+        "psr-4": { "Netgen\\Bundle\\MetadataBundle\\Tests\\": "tests/" }
+    },
     "extra": {
         "branch-alias": {
             "dev-4.0.x": "4.0.x-dev"
