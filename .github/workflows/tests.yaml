@@ -28,7 +28,7 @@ jobs:
 
       # The package does not name the content forms, whose classes its form uses
       - run: |
-          composer require --no-update ibexa/content-forms:^4.0
+          composer require --no-update se7enxweb/content-forms:^4.6.33.1
           composer update --prefer-dist --no-progress --no-scripts --no-plugins
 
       - run: find bundle tests -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null
